@@ -1,8 +1,107 @@
 {
-  "count": 2510,
-  "published": 2299,
+  "count": 2519,
+  "published": 2308,
   "drafts": 211,
   "reports": [
+    {
+      "title": "贵州茅台（600519.SH）费雪寻找普通股15条原则深度分析",
+      "path": "reports/茅台/贵州茅台-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "茅台",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "苹果（AAPL）费雪寻找普通股15条原则深度研究",
+      "path": "reports/苹果/苹果-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "苹果",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "英伟达（NVDA）费雪寻找普通股15条原则深度分析",
+      "path": "reports/英伟达/英伟达-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "英伟达",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "拼多多（PDD.US）费雪寻找普通股15条原则深度研究",
+      "path": "reports/拼多多/拼多多-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "拼多多",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "快手科技（01024.HK）费雪寻找普通股15条原则深度研究",
+      "path": "reports/快手/快手-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "快手",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "谷歌（Alphabet，GOOGL / GOOG）费雪寻找普通股15条原则深度分析",
+      "path": "reports/Google/谷歌-费雪15条原则深度分析-20261203.md",
+      "bucket": "公司",
+      "group": "Google",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-03",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "阿里巴巴（09988.HK / BABA）费雪寻找普通股15条原则深度分析",
+      "path": "reports/阿里巴巴/阿里巴巴-费雪15条原则深度分析-20261202.md",
+      "bucket": "公司",
+      "group": "阿里巴巴",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "腾讯控股（0700.HK）费雪寻找普通股15条原则深度研究",
+      "path": "reports/腾讯/腾讯-费雪15条原则深度分析-20261202.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "Claude Code、Codex 与 Gemini 之间，怎样把工作上下文带走？",
+      "path": "reports/AI产业研究/跨AI产品的上下文迁移研究-20261202.md",
+      "bucket": "专题",
+      "group": "AI产业研究",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-02",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来",
       "path": "reports/居民财富中的股票占比-国常会与中国展望-20261127.md",
